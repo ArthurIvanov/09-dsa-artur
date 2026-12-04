@@ -9,7 +9,9 @@ export interface PlaceholderProps {
 }
 
 const StyledPlaceholder = styled.div<PlaceholderProps>`
-	color: black;
+	color: ${props => props.theme.colors.text.main};
+	padding: 16px 32px;
+	background: ${props => props.theme.colors.bg.neutral.section.calm}
 `
 
 /**
