@@ -34,7 +34,7 @@ const Path = styled.path`
  * Компонент иконка
  */
 export const Icon: FC<ISvgProps> = ({
-	iconName = "browser",
+	iconName = "user",
 	block = false,
 	size = 24,
 	...props

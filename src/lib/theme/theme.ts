@@ -3,7 +3,7 @@ import { colors, typography, spacers, zIndices } from "./tokens";
 
 export const lightTheme: DefaultTheme = {
 	colors: {
-		transpatent: "transparent",
+		transparent: "transparent",
 		bg: {
 			disabled: colors.grey[100],
 			neutral: {
@@ -120,23 +120,7 @@ export const lightTheme: DefaultTheme = {
 					active: colors.grey[700],
 				},
 			},
-			red: {
-				calm: {
-					enabled: colors.red[50],
-					hover: colors.red[100],
-					active: colors.red[200],
-				},
-				loud: {
-					enabled: colors.red[400],
-					hover: colors.red[500],
-					active: colors.red[600],
-				},
-				bold: {
-					enabled: colors.red[500],
-					hover: colors.red[600],
-					active: colors.red[700],
-				},
-			},
+			
 		},
 		border: {
 			disabled: colors.grey[100],
@@ -305,6 +289,7 @@ export const lightTheme: DefaultTheme = {
 		fontFamily: {
 			heading: `Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'`,
 			text: `Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'`,
+			component: `Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'`,
 			monospace: `'SFMono-Medium', 'SF Mono', 'Segoe UI Mono', 'Roboto Mono', 'Ubuntu Mono', Menlo, Consolas, Courier, monospace`,
 		},
 		fontSize: {
@@ -368,10 +353,10 @@ export const lightTheme: DefaultTheme = {
 			section: spacers[48],
 		},
 		padding: {
-			compact: spacers[8],
-			default: spacers[16],
-			relaxed: spacers[24],
-			large: spacers[32],
+			xs: spacers[8],
+			s: spacers[16],
+			m: spacers[24],
+			l: spacers[32],
 		},
 		height: {
 			xxxxSmall: spacers[4],
@@ -415,7 +400,7 @@ export const lightTheme: DefaultTheme = {
 export const darkTheme: DefaultTheme = {
 	...lightTheme,
 	colors: {
-		transpatent: "transpatent",
+		transparent: `transparent`,
 		bg: {
 			disabled: colors.grey[700],
 			neutral: {

@@ -1,15 +1,17 @@
 import React from "react";
-import { GlobalStyle, lightTheme, darkTheme } from "./lib/theme";
-import { Placeholder } from "./lib/placeholder";
+import { GlobalStyle, lightTheme, darkTheme, Button } from "./lib";
+
 import { ThemeProvider } from "styled-components";
 
 function App() {
-	const switcher = false;
+	const switcher = true;
 	return (
 		<ThemeProvider theme={switcher ? lightTheme : darkTheme}>
 			<GlobalStyle/>
 			<main>
-				<Placeholder text="Hello DSA!" />
+				<Button />
+				
+				
 			</main>
 		</ThemeProvider>
 	);

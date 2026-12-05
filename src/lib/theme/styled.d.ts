@@ -3,7 +3,7 @@ import "styled-components";
 declare module "styled-components" {
 	export interface DefaultTheme {
 		colors: {
-			transpatent: string;
+			transparent: string;
 			bg: {
 				disabled: string;
 				neutral: {
@@ -268,6 +268,7 @@ declare module "styled-components" {
 			fontFamily: {
 				heading: string;
 				text: string;
+				component: string;
 				monospace: string;
 			};
 			fontSize: {
@@ -331,10 +332,10 @@ declare module "styled-components" {
 				section: string;
 			};
 			padding: {
-				compact: string;
-				default: string;
-				relaxed: string;
-				large: string;
+				xs: string;
+				s: string;
+				m: string;
+				l: string;
 			};
 			height: {
 				xxxxSmall: string;
