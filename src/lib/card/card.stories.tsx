@@ -1,7 +1,7 @@
 import { Card } from "./card";
 
 export default {
-    title: 'Card',
+    title: 'Компоненты/Card',
     component: Card,
     parameters: {
         status: {
