@@ -1,13 +1,47 @@
 import styled from "styled-components"
 import { Icon } from "../icon";
 
-interface IButtonProps {
+export interface IButtonProps {
+    /**
+     *  Визуальное разделение новости
+     */
+
     appearance?: 'primary' | 'secondary' | 'onDark' | 'onLight' | 'inverted';
+
+    /**
+     * Размер компонента
+     */
+
     size?: 'base' | 'small';
+
+    /**
+     * Делает кнопку недоступной для взаимодействия
+     */
+
     loading?: boolean;
+
+    /**
+     * Отображает процесс выполнения вызванный нажатием
+     */
+
     disabled?: boolean;
+
+    /**
+     * Отображает иконку до текста
+     */
+
     iconBefore?: string;
+
+    /**
+     * Отображает иконку после текста
+     */
+
     iconAfter?: string;
+
+    /**
+     * Наполнение текстом
+     */
+
     text?: string;
 }
 
@@ -22,17 +56,10 @@ const StyledButton = styled.button<IButtonProps>`
     font-family: ${props => props.theme.typography.fontFamily.component};
     font-weight: 500;
     border: none;
-
-    // НЕ ОТОБРАЖАЕТСЯ с второй тенью
     &:focus {
         box-shadow: ${props => props.theme.focus};   
     }
 
-    // PROPS LOGIC
-
-    // APPEARANCE
-
-    // PRIMARY
     ${props => props.appearance === "primary" &&`
         box-shadow: inset 0 0 1px ${props.theme.colors.transparent};
         color: ${props.theme.colors.text.inverted};
@@ -51,7 +78,7 @@ const StyledButton = styled.button<IButtonProps>`
         
         `}
 
-    // SECONDARY
+
     ${props => props.appearance === "secondary" &&`
         background-color: ${props.theme.colors.transparent}};
         
@@ -72,7 +99,7 @@ const StyledButton = styled.button<IButtonProps>`
 
         `}
 
-    // onDark
+
     ${props => props.appearance === "onDark" &&`
         background-color: ${props.theme.colors.transparent};
         
@@ -93,7 +120,7 @@ const StyledButton = styled.button<IButtonProps>`
 
         `}
 
-    // onLight
+
     ${props => props.appearance === "onLight" &&`
          background-color: ${props.theme.colors.transparent};
         
@@ -114,8 +141,6 @@ const StyledButton = styled.button<IButtonProps>`
 
         `}
 
-    // SIZE
-    //  BASE
     ${props => props.size === "base" && `
         padding: ${props.theme.spacing.padding.xs} ${props.theme.spacing.padding.m};
         font-size: ${props.theme.typography.fontSize.component.base};
@@ -128,7 +153,6 @@ const StyledButton = styled.button<IButtonProps>`
         line-height: ${props.theme.typography.lineHeight.component.small};
         `}
 
-    // DISABLED
     ${props => props.disabled && `
         &:disabled {
             cursor: not-allowed;
@@ -143,8 +167,9 @@ const StyledButton = styled.button<IButtonProps>`
 
 `
 
-
-
+/**
+ * Используется как первичный призыв к действию. Может быть использована несколько раз на странице но, в рамках одного контекста
+ */
 export const Button: React.FC<IButtonProps> = ({
     text="Hello developer", 
     appearance="secondary", 

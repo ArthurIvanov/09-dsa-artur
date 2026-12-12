@@ -2,7 +2,7 @@ import styled from "styled-components";
 import { iconTypes } from "../icon";
 import { Icon } from "../icon";
 
-interface IButtonLinkProps {
+export interface IButtonLinkProps {
 	appearance?: "primary" | "inverted";
 	disabled?: boolean;
 	iconBefore?: iconTypes;

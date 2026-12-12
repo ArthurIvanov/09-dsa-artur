@@ -69,8 +69,7 @@ const StyledBadge = styled.div<IBadgeProps>`
             background: ${props.theme.colors.bg[props.appearance].calm.enabled};
             color: ${props.theme.colors.text[props.appearance].loud.enabled};
             border-color: ${
-				props.theme.colors.border[props.appearance].calm.enabled
-			};
+				props.theme.colors.border[props.appearance].calm.enabled};
             
             `}
 `;
@@ -81,7 +80,7 @@ const StyledBadge = styled.div<IBadgeProps>`
 export const Badge: React.FC<IBadgeProps> = ({
 	text = "Hello badge",
 	size = "small",
-	appearance = "grey",
+	appearance = "green",
 	outlined = false,
 }) => {
 	return (

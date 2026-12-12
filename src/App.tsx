@@ -1,5 +1,5 @@
 import React from "react";
-import { GlobalStyle, lightTheme, darkTheme, Button, Badge, ButtonLink } from "./lib";
+import { GlobalStyle, lightTheme, darkTheme, CardComp, Card, ButtonLink } from "./lib";
 
 import { ThemeProvider } from "styled-components";
 
@@ -9,9 +9,9 @@ function App() {
 		<ThemeProvider theme={switcher ? lightTheme : darkTheme}>
 			<GlobalStyle/>
 			<main>
-				<Button />
-				<ButtonLink appearance="primary" text="Primary" />
-				<Badge text="New" appearance="blue" size="base"/>
+				<Card  newsData="12.12.2026" badgeText="Важное" text="Составной компонент" buttonText="Next" />
+				<CardComp appearance="green" footerStart={[<ButtonLink text="News" appearance="inverted"/>, <ButtonLink text="News" appearance="inverted"/>]}/>
+			
 			</main>
 		</ThemeProvider>
 	);

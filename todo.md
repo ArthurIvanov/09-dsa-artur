@@ -29,9 +29,14 @@ Badge
 
 
 Card
-    structure
-    export
-    import
-    main-styles
-    interface
+    ✅ structure
+    ✅ export
+    ✅ import
+    ✅ main-styles
+    ✅ interface
     props & styles
+
+Storybook
+
+Deploy — Netlify
+
